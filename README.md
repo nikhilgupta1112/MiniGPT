@@ -1,7 +1,7 @@
 # MiniGPT — a GPT built from scratch in pure NumPy
 
 [![tests](https://github.com/nikhilgupta1112/MiniGPT/actions/workflows/tests.yml/badge.svg)](https://github.com/nikhilgupta1112/MiniGPT/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-numpy%20only-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 

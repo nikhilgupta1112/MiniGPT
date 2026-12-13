@@ -7,7 +7,7 @@ name = "minigpt"
 version = "0.1.0"
 description = "A GPT-style transformer language model built from scratch in pure NumPy"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Nikhil Gupta" }]
 dependencies = ["numpy>=1.22"]
